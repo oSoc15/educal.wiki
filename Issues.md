@@ -8,16 +8,14 @@ EduCal bug reporting checklist
 2. Content
 	- No speculation, no suggestions
 	- Avoid duplication
-	- "dry" reporting (no emotion)
+	- "Dry" reporting (no emotion)
 	- One issue or bug per report
 	- Prioritize (don't bug people with unimportant bugs)
 
-# Features
-
-1. Description
+3. Description
 	- Detailed, but concise. Provide as much context as you can.
 
-2. Design / examples
+4. Design / examples
 	- If you don't have a visual, provide an example or something people can relate to.
 
 # Bugs
