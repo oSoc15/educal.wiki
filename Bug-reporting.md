@@ -1,26 +1,35 @@
 EduCal bug reporting checklist
 
-1 Summarizing title
-- Will my audience (developers) understand?
+# Overall
 
-2 System information
-- Device
-- OS, version
-- Browser / app + version
+1. Summarizing title
+	- Consider the reader. Will everybody know what it's about, and understand?
 
-3 Steps to reproduce
-- Screenshots
+2. Content
+	- No speculation, no suggestions
+	- Avoid duplication
+	- "dry" reporting (no emotion)
+	- One issue or bug per report
+	- Prioritize (don't bug people with unimportant bugs)
 
-4 Expected result
-- Design or example
+# Features
 
-5 Actual result
-- Screenshots
-- Console log
+1. Description
+	- Detailed, but concise. Provide as much context as you can.
 
-6 Overall tips for reporting
-- No speculation, no suggestions
-- Avoid duplication    
-- "dry" reporting (no emotion)
-- 1 issue or bug per report
-- Prioritize (don't bug people with unimportant bugs)
+2. Design / examples
+	- If you don't have a visual, provide an example or something people can relate to.
+
+# Bugs
+
+1. System information
+	- Device / OS / versions
+
+2. Steps to reproduce
+	- Screenshots, when this happened I pressed that, ...
+
+3. Expected result
+	- Design, description, example
+
+4. Actual result
+	- Screenshots, console log, ...
